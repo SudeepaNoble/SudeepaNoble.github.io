@@ -9,12 +9,6 @@ export type SocialLink = {
 
 export const socials: SocialLink[] = [
   {
-    kind: "email",
-    label: "Email",
-    ariaLabel: "Email Sudeepa Kolli",
-    href: "mailto:sudeepanoble@gmail.com",
-  },
-  {
     kind: "linkedin",
     label: "LinkedIn",
     ariaLabel: "Visit Sudeepa Kolli on LinkedIn",
