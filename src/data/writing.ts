@@ -13,6 +13,7 @@ export type WritingCategory =
 export type WritingSection =
   | "Grad School Applications"
   | "Life, Work & Ideas"
+  | "While we're here"
   | "Featured Mentions";
 
 export type WritingEntry = {
@@ -27,6 +28,7 @@ export type WritingEntry = {
   xImpressions?: number[];
   mediumImpressions?: string;
   impressionsSummary?: string;
+  internalArticle?: boolean;
 };
 
 export const writing: WritingEntry[] = [
@@ -114,6 +116,7 @@ export const writing: WritingEntry[] = [
     date: "2026-01-23",
     externalUrl: "https://x.com/i_sudeepa/status/2014568664910201092?s=20",
     readingTime: "2 min read",
+    internalArticle: true,
     xImpressions: [104080],
     impressionsSummary: "104,080 impressions over X",
   },
@@ -128,6 +131,7 @@ export const writing: WritingEntry[] = [
     externalUrl: "https://x.com/i_sudeepa/status/2102774861135483047?s=20",
     xImpressions: [72441],
     impressionsSummary: "72,441 impressions over X",
+    internalArticle: true,
   },
   {
     slug: "x-thread-2015265792422736209",
@@ -141,6 +145,7 @@ export const writing: WritingEntry[] = [
     readingTime: "2 min read",
     xImpressions: [11518],
     impressionsSummary: "11,518 impressions over X",
+    internalArticle: true,
   },
   {
     slug: "clear-switches-prevent-burnout",
@@ -154,6 +159,7 @@ export const writing: WritingEntry[] = [
     readingTime: "3 min read",
     xImpressions: [35401],
     impressionsSummary: "35,401 impressions over X",
+    internalArticle: true,
   },
   {
     slug: "creativity-is-not-a-luxury",
@@ -167,6 +173,19 @@ export const writing: WritingEntry[] = [
     readingTime: "3 min read",
     xImpressions: [2312],
     impressionsSummary: "2,312 impressions over X",
+    internalArticle: true,
+  },
+  {
+    slug: "i-thought-i-had-more-time-in-boise",
+    title: "I Thought I Had More Time in Boise",
+    shortDescription:
+      "a reflection on postponed plans, ordinary evenings, and making room for the people and experiences that matter.",
+    section: "While we're here",
+    category: "Reflection",
+    date: "2026-11-30",
+    externalUrl: "#",
+    readingTime: "4 min read",
+    internalArticle: true,
   },
   {
     slug: "cna-india-brain-drain",
