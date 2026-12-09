@@ -13,7 +13,8 @@ export type WritingCategory =
 export type WritingSection =
   | "Grad School Applications"
   | "Life, Work & Ideas"
-  | "While we're here"
+  | "Products"
+  | "Newsletter coming soon"
   | "Featured Mentions";
 
 export type WritingEntry = {
@@ -107,6 +108,89 @@ export const writing: WritingEntry[] = [
     impressionsSummary: "12,434 impressions over Medium + X",
   },
   {
+    slug: "google-wtm-apac-scholarship-2020",
+    title: "Google WTM APAC Scholarship 2020",
+    shortDescription:
+      "A reflection on being selected for the Google Women Techmakers APAC scholarship and what the opportunity meant to me.",
+    section: "Grad School Applications",
+    category: "Grad School",
+    date: "2020-07-07",
+    externalUrl:
+      "https://sudeepa-kolli.medium.com/google-wtm-apac-scholarship-2020-9dabe5ddf052",
+    readingTime: "3 min read",
+  },
+  {
+    slug: "myths-about-studying-abroad",
+    title: "Myths About Studying Abroad",
+    shortDescription:
+      "A practical look at common assumptions about pursuing a master's degree abroad.",
+    section: "Grad School Applications",
+    category: "Application Guide",
+    date: "2023-10-15",
+    externalUrl:
+      "https://sudeepa-kolli.medium.com/myths-about-studying-abroad-c060cef6335e",
+    readingTime: "4 min read",
+  },
+  {
+    slug: "unlocking-application-fee-waivers",
+    title: "Unlocking Application Fee Waivers for Your Dream Universities",
+    shortDescription:
+      "A guide to finding and requesting application fee waivers when applying to universities.",
+    section: "Grad School Applications",
+    category: "Application Guide",
+    date: "2023-10-05",
+    externalUrl:
+      "https://sudeepa-kolli.medium.com/unlocking-application-fee-waivers-for-your-dream-universities-3794ed546256",
+    readingTime: "4 min read",
+  },
+  {
+    slug: "networking-101",
+    title: "Networking 101",
+    shortDescription:
+      "A guide to building thoughtful professional connections before you need them.",
+    section: "Life, Work & Ideas",
+    category: "Networking",
+    date: "2024-07-24",
+    externalUrl: "https://sudeepa-kolli.medium.com/networking-101-3c243943aa41",
+    readingTime: "5 min read",
+  },
+  {
+    slug: "techniques-i-learned-after-building-applications-through-codex",
+    title: "10 Techniques I Learned After Building Applications Through Codex",
+    shortDescription:
+      "Practical lessons from building applications with Codex and learning where the tools help most.",
+    section: "Products",
+    category: "Thread",
+    date: "2026-11-01",
+    externalUrl:
+      "https://sudeepa-kolli.medium.com/10-techniques-i-learned-after-building-applications-through-codex-b0427faa193f",
+    readingTime: "6 min read",
+  },
+  {
+    slug: "the-four-personality-paths",
+    title: "The Four Personality Paths: How People Want to Be Approached",
+    shortDescription:
+      "A framework for understanding how different people prefer to communicate and be approached.",
+    section: "Life, Work & Ideas",
+    category: "Reflection",
+    date: "2026-01-18",
+    externalUrl:
+      "https://sudeepa-kolli.medium.com/the-four-personality-paths-how-people-want-to-be-approached-9133b7c43e2a",
+    readingTime: "5 min read",
+  },
+  {
+    slug: "i-am-writing-this-only-to-feel-lighter",
+    title: "I Am Writing This Only to Feel Lighter",
+    shortDescription:
+      "A personal reflection on writing through a difficult moment without trying to make it dramatic.",
+    section: "Life, Work & Ideas",
+    category: "Life",
+    date: "2026-02-22",
+    externalUrl:
+      "https://sudeepa-kolli.medium.com/i-am-writing-this-only-to-feel-lighter-4ab97c0b1c3b",
+    readingTime: "4 min read",
+  },
+  {
     slug: "x-thread-2014568664910201092",
     title: "The Art of Reaching Out",
     shortDescription:
@@ -176,11 +260,23 @@ export const writing: WritingEntry[] = [
     internalArticle: true,
   },
   {
+    slug: "how-to-find-your-next-product-idea",
+    title: "How to Find Your Next Product Idea",
+    shortDescription:
+      "A practical guide to spotting unsolved problems, observing changing expectations, and validating what to build next.",
+    section: "Products",
+    category: "Thread",
+    date: "2026-12-09",
+    externalUrl: "https://x.com/i_sudeepa/status/2130529805145936309?a=T2sz8YXc1IBsmoPlfTE&s=20",
+    xImpressions: [],
+    internalArticle: true,
+  },
+  {
     slug: "i-thought-i-had-more-time-in-boise",
     title: "I Thought I Had More Time in Boise",
     shortDescription:
       "a reflection on postponed plans, ordinary evenings, and making room for the people and experiences that matter.",
-    section: "While we're here",
+    section: "Newsletter coming soon",
     category: "Reflection",
     date: "2026-11-30",
     externalUrl: "#",
