@@ -144,53 +144,6 @@ export const writing: WritingEntry[] = [
     readingTime: "4 min read",
   },
   {
-    slug: "networking-101",
-    title: "Networking 101",
-    shortDescription:
-      "A guide to building thoughtful professional connections before you need them.",
-    section: "Life, Work & Ideas",
-    category: "Networking",
-    date: "2024-07-24",
-    externalUrl: "https://sudeepa-kolli.medium.com/networking-101-3c243943aa41",
-    readingTime: "5 min read",
-  },
-  {
-    slug: "techniques-i-learned-after-building-applications-through-codex",
-    title: "10 Techniques I Learned After Building Applications Through Codex",
-    shortDescription:
-      "Practical lessons from building applications with Codex and learning where the tools help most.",
-    section: "Products",
-    category: "Thread",
-    date: "2026-11-01",
-    externalUrl:
-      "https://sudeepa-kolli.medium.com/10-techniques-i-learned-after-building-applications-through-codex-b0427faa193f",
-    readingTime: "6 min read",
-  },
-  {
-    slug: "the-four-personality-paths",
-    title: "The Four Personality Paths: How People Want to Be Approached",
-    shortDescription:
-      "A framework for understanding how different people prefer to communicate and be approached.",
-    section: "Life, Work & Ideas",
-    category: "Reflection",
-    date: "2026-01-18",
-    externalUrl:
-      "https://sudeepa-kolli.medium.com/the-four-personality-paths-how-people-want-to-be-approached-9133b7c43e2a",
-    readingTime: "5 min read",
-  },
-  {
-    slug: "i-am-writing-this-only-to-feel-lighter",
-    title: "I Am Writing This Only to Feel Lighter",
-    shortDescription:
-      "A personal reflection on writing through a difficult moment without trying to make it dramatic.",
-    section: "Life, Work & Ideas",
-    category: "Life",
-    date: "2026-02-22",
-    externalUrl:
-      "https://sudeepa-kolli.medium.com/i-am-writing-this-only-to-feel-lighter-4ab97c0b1c3b",
-    readingTime: "4 min read",
-  },
-  {
     slug: "x-thread-2014568664910201092",
     title: "The Art of Reaching Out",
     shortDescription:
@@ -216,6 +169,18 @@ export const writing: WritingEntry[] = [
     xImpressions: [72441],
     impressionsSummary: "72,441 impressions over X",
     internalArticle: true,
+  },
+  {
+    slug: "the-four-personality-paths",
+    title: "The Four Personality Paths: How People Want to Be Approached",
+    shortDescription:
+      "A framework for understanding how different people prefer to communicate and be approached.",
+    section: "Life, Work & Ideas",
+    category: "Reflection",
+    date: "2026-01-18",
+    externalUrl:
+      "https://sudeepa-kolli.medium.com/the-four-personality-paths-how-people-want-to-be-approached-9133b7c43e2a",
+    readingTime: "5 min read",
   },
   {
     slug: "x-thread-2015265792422736209",
