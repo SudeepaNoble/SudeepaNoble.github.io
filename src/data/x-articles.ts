@@ -1298,5 +1298,246 @@ export const xArticles = {
         "text": "your courage. and your willingness to stay near the field long enough for something to come galloping toward you."
       }
     ]
+  },
+  "how-to-find-your-next-product-idea": {
+    "title": "how to find your next product idea",
+    "blocks": [
+      {
+        "type": "unstyled",
+        "text": "one of the things i find fascinating about building products is that solving one problem often reveals another. look at how the delivery ecosystem in india has evolved."
+      },
+      {
+        "type": "unstyled",
+        "text": "people wanted restaurant food without having to step out of their homes. zomato and swiggy made that possible. people wanted the same convenience for groceries, and bigbasket and other online grocery platforms catered to that need. then people wanted their groceries delivered within minutes instead of planning their purchases in advance. blinkit, zepto and instamart made quick commerce a part of everyday life."
+      },
+      {
+        "type": "unstyled",
+        "text": "now, people want the convenience of food delivery without having to pay so much in platform fees, delivery charges and packaging fees. we're seeing products like toing and ownly emerge around affordability. what's interesting is that toing was launched by swiggy itself. a company that already serves millions of people identified another opportunity within the very market it helped create."
+      },
+      {
+        "type": "unstyled",
+        "text": "the underlying human needs haven't changed much. people still need food and groceries. what's constantly changing is their expectation of how accessible, affordable and convenient these things should be."
+      },
+      {
+        "type": "unstyled",
+        "text": "and i think there's a lot to learn from this if you're trying to figure out what to build next."
+      },
+      {
+        "type": "header-two",
+        "text": "1. look at what existing products leave unsolved"
+      },
+      {
+        "type": "unstyled",
+        "text": "when you're looking for a product idea, don't immediately dismiss a problem just because someone has already built a solution for it. the existence of competitors can actually make your discovery process easier. you already know that there are people who care about the problem and, in many cases, people who are willing to pay to solve it. now you get to study where those solutions fall short."
+      },
+      {
+        "type": "unstyled",
+        "text": "look at the evolution of website builders. wordpress made it possible for people to create and manage websites. wix and squarespace made website creation more accessible to people without technical backgrounds. webflow gave designers greater control without requiring traditional development. now, tools like lovable and bolt allow people to describe what they want to build in natural language."
+      },
+      {
+        "type": "unstyled",
+        "text": "all these products exist within a similar space, yet they cater to different expectations, levels of technical ability and types of customers. the opportunity lies in understanding what people still struggle with after adopting an existing solution."
+      },
+      {
+        "type": "unstyled",
+        "text": "some questions worth asking:"
+      },
+      {
+        "type": "unordered-list-item",
+        "text": "what are people constantly complaining about?"
+      },
+      {
+        "type": "unordered-list-item",
+        "text": "what are they paying for but still dissatisfied with?"
+      },
+      {
+        "type": "unordered-list-item",
+        "text": "what additional tools do they need to make an existing product work for them?"
+      },
+      {
+        "type": "unordered-list-item",
+        "text": "who finds the existing products too expensive, complicated or time-consuming?"
+      },
+      {
+        "type": "unordered-list-item",
+        "text": "what are people still doing manually?"
+      },
+      {
+        "type": "unstyled",
+        "text": "sometimes your next product idea is sitting in the one-star reviews of an already successful product."
+      },
+      {
+        "type": "header-two",
+        "text": "2. pay attention to cultural shifts"
+      },
+      {
+        "type": "unstyled",
+        "text": "cultural shifts are a great starting point for product discovery. how people live, work, socialize, consume information and spend their money is constantly changing, and with every change comes a different set of problems."
+      },
+      {
+        "type": "unstyled",
+        "text": "if people are feeling lonelier, more disorganized or less healthy, what are they already doing to feel better? and where are those options falling short?"
+      },
+      {
+        "type": "unstyled",
+        "text": "take loneliness, for example. we have more ways to communicate with people than ever before, yet many people struggle to form meaningful friendships, especially after moving to a new city or entering adulthood. timeleft is an interesting product in this space. it brings strangers together over dinner and takes care of the matching and reservations. you simply show up. people are willing to pay someone to make meeting other people easier."
+      },
+      {
+        "type": "unstyled",
+        "text": "or look at how people are consuming content. we have access to an overwhelming amount of information, but very little time to process it. people want to read more, remember what they've read and make better use of that knowledge. products like readwise help people revisit and organize their highlights, while blinkist caters to people who want to explore the key ideas from books in less time."
+      },
+      {
+        "type": "unstyled",
+        "text": "then there's the growing interest in health and fitness. people want to eat better, sleep better and exercise more consistently. products like whoop, oura and healthifyme address different parts of that need. but there are opportunities beyond these products too. perhaps someone wants to eat healthier but doesn't have the time to plan meals, shop for ingredients and cook every day. what could you build for that person?"
+      },
+      {
+        "type": "unstyled",
+        "text": "the interesting part of studying cultural shifts is that you start noticing problems before you start thinking about features. pay attention to what people are talking about more frequently, what they're growing tired of, what they're prioritizing differently and what they're willing to spend money on."
+      },
+      {
+        "type": "header-two",
+        "text": "3. start with your own problems"
+      },
+      {
+        "type": "unstyled",
+        "text": "one of the easiest people to study is yourself. look at your day, the things you do repeatedly, the things you keep postponing, the things that frustrate you and the things you wish someone else could take care of."
+      },
+      {
+        "type": "unstyled",
+        "text": "what have you already created a workaround for? maybe you have an elaborate spreadsheet to manage your finances. maybe you're constantly switching between five different apps to organize your work. maybe you've built a little tool for yourself because nothing else worked quite the way you wanted it to. these are all worth exploring."
+      },
+      {
+        "type": "unstyled",
+        "text": "having experienced a problem yourself gives you a useful starting point. you understand the context, the frustrations and the little details that someone looking at the problem from the outside might miss. you might also have easier access to people who share similar experiences, making it easier to get feedback and find your first few users."
+      },
+      {
+        "type": "unstyled",
+        "text": "the next step is figuring out how many other people experience the same problem, how frequently they encounter it, how they're currently solving it and whether they'd pay for a better solution."
+      },
+      {
+        "type": "unstyled",
+        "text": "your own frustration is a starting point for discovery, not proof that a market exists."
+      },
+      {
+        "type": "header-two",
+        "text": "4. pick a niche and understand how those people live"
+      },
+      {
+        "type": "unstyled",
+        "text": "another approach is to start with a specific group of people rather than a specific product idea. pick a group you're familiar with or genuinely curious about. international students, independent creators, working professionals living alone, small business owners, freelance designers or first-time parents."
+      },
+      {
+        "type": "unstyled",
+        "text": "try to understand what a typical day looks like for them. what are their biggest expenses? what consumes most of their time? what do they wish they could delegate? what tools do they currently use? what are they trying to achieve?"
+      },
+      {
+        "type": "unstyled",
+        "text": "for example, an international student moving to the united states has to figure out housing, banking, insurance, university paperwork, internships, taxes and immigration requirements, often within a very short period of time. having been through this experience myself, i know how much time goes into simply figuring things out. each of those areas contains multiple problems worth exploring."
+      },
+      {
+        "type": "unstyled",
+        "text": "the more deeply you understand a particular group, the easier it becomes to notice problems that aren't obvious to everyone else. you also begin to understand their language, where they spend their time online, how they make purchasing decisions and how you might eventually reach them."
+      },
+      {
+        "type": "unstyled",
+        "text": "understanding your niche can help you with both product discovery and distribution."
+      },
+      {
+        "type": "header-two",
+        "text": "5. understand what people are willing to pay for"
+      },
+      {
+        "type": "unstyled",
+        "text": "if your goal is to build a business, you need to understand the relationship between people's time, money and priorities."
+      },
+      {
+        "type": "unstyled",
+        "text": "one particularly interesting group to build for is people who have more money than time. think about busy professionals, founders, consultants and business owners. they might be perfectly capable of doing something themselves, but the time it takes makes it worth paying someone else to do it."
+      },
+      {
+        "type": "unstyled",
+        "text": "this is part of the appeal of products like superhuman, which helps professionals manage email more efficiently, or calendly, which reduces the back-and-forth involved in scheduling meetings. even something as simple as grocery delivery becomes incredibly valuable when you consider the time spent getting ready, travelling to a store, finding everything you need, waiting in line and coming back home."
+      },
+      {
+        "type": "unstyled",
+        "text": "on the other hand, there are people who have more time than money. they're willing to spend time comparing prices, finding discounts or learning how to do something themselves. products that help them reduce their expenses or make better financial decisions can be equally valuable. there are businesses to be built for both groups."
+      },
+      {
+        "type": "unstyled",
+        "text": "broadly, i would look for opportunities where a product can:"
+      },
+      {
+        "type": "unordered-list-item",
+        "text": "save people time"
+      },
+      {
+        "type": "unordered-list-item",
+        "text": "save people money"
+      },
+      {
+        "type": "unordered-list-item",
+        "text": "help people make more money"
+      },
+      {
+        "type": "unordered-list-item",
+        "text": "reduce effort or mental load"
+      },
+      {
+        "type": "unordered-list-item",
+        "text": "improve something they deeply care about"
+      },
+      {
+        "type": "unstyled",
+        "text": "before building anything, understand what people are already spending to solve the problem. are they paying for software, hiring someone, buying multiple subscriptions or spending hours doing something manually? existing spending, whether in time or money, is a useful signal that the problem matters."
+      },
+      {
+        "type": "unstyled",
+        "text": "the more frequently people experience a problem, the more costly it is to leave unsolved, and the more dissatisfied they are with their current options, the more interesting the opportunity becomes."
+      },
+      {
+        "type": "header-two",
+        "text": "6. validate the problem before building the product"
+      },
+      {
+        "type": "unstyled",
+        "text": "with the tools we have today, it's incredibly tempting to go from an idea to a working product in a weekend. and while i love how accessible building has become, i think it makes understanding what to build even more important."
+      },
+      {
+        "type": "unstyled",
+        "text": "before spending time building a product, find a few people who experience the problem. instead of pitching your idea and asking whether they would use it, ask them about the last time they encountered the problem. how did they solve it? how much time did it take? did they pay for anything? what frustrated them about the experience?"
+      },
+      {
+        "type": "unstyled",
+        "text": "people might tell you that your idea sounds amazing, but their existing behavior will often tell you much more about whether they actually need it."
+      },
+      {
+        "type": "unstyled",
+        "text": "you don't necessarily need a fully functioning product to validate an idea either. a prototype, a manual service, a landing page or a small paid experiment can help you understand whether people are interested enough to take action."
+      },
+      {
+        "type": "unstyled",
+        "text": "you'll probably learn more from observing someone struggle with a real problem for thirty minutes than from spending an entire weekend brainstorming startup ideas."
+      },
+      {
+        "type": "header-two",
+        "text": "so, what should you build next?"
+      },
+      {
+        "type": "unstyled",
+        "text": "i think the process of finding a product idea begins with becoming a better observer. observe how people live, notice what they're getting frustrated with, understand what they're willing to spend money on and look at how their expectations are changing. pay attention to the little inconveniences that people have accepted as a normal part of their lives."
+      },
+      {
+        "type": "unstyled",
+        "text": "you don't necessarily need to invent a completely new category. you could make something more accessible, more affordable, more convenient or simply more enjoyable for a particular group of people. even within a seemingly saturated market, there are people whose needs aren't being adequately served."
+      },
+      {
+        "type": "unstyled",
+        "text": "the next time you find yourself wondering what to build, spend some time understanding how people live, what they're trying to achieve and what's getting in their way."
+      },
+      {
+        "type": "unstyled",
+        "text": "there are problems everywhere. the skill worth developing is knowing which ones are worth solving."
+      }
+    ]
   }
 } as const;
