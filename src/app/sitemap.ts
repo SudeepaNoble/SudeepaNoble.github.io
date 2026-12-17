@@ -3,7 +3,7 @@ import type { MetadataRoute } from "next";
 const siteUrl = "https://sudeepanoble.github.io";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return ["/", "/projects/", "/writing/"].map((path) => ({
+  return ["/", "/projects/", "/writing/", "/along-the-way/"].map((path) => ({
     url: `${siteUrl}${path}`,
     lastModified: new Date(),
     changeFrequency: "monthly",

@@ -23,6 +23,11 @@ export function WritingRow({
                 <h3 className="font-display text-lg font-medium text-ink transition-colors group-hover:text-accent dark:text-bone dark:group-hover:text-accent-dark sm:text-xl">
                   {entry.title}
                 </h3>
+                {entry.source ? (
+                  <span className="font-mono text-xs font-medium text-accent dark:text-accent-dark">
+                    {entry.source}
+                  </span>
+                ) : null}
                 {entry.impressionsSummary ? <span className="font-mono text-xs text-ink-soft/75 dark:text-bone-soft/70">{entry.impressionsSummary}</span> : null}
               </div>
               <p className="max-w-2xl text-sm text-ink-soft dark:text-bone-soft">{entry.shortDescription}</p>

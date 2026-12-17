@@ -14,7 +14,6 @@ export type WritingSection =
   | "Grad School Applications"
   | "Life, Work & Ideas"
   | "Products"
-  | "Newsletter coming soon"
   | "Featured Mentions";
 
 export type WritingEntry = {
@@ -30,6 +29,7 @@ export type WritingEntry = {
   mediumImpressions?: string;
   impressionsSummary?: string;
   internalArticle?: boolean;
+  source?: string;
 };
 
 export const writing: WritingEntry[] = [
@@ -171,18 +171,6 @@ export const writing: WritingEntry[] = [
     internalArticle: true,
   },
   {
-    slug: "the-four-personality-paths",
-    title: "The Four Personality Paths: How People Want to Be Approached",
-    shortDescription:
-      "A framework for understanding how different people prefer to communicate and be approached.",
-    section: "Life, Work & Ideas",
-    category: "Reflection",
-    date: "2026-01-18",
-    externalUrl:
-      "https://sudeepa-kolli.medium.com/the-four-personality-paths-how-people-want-to-be-approached-9133b7c43e2a",
-    readingTime: "5 min read",
-  },
-  {
     slug: "x-thread-2015265792422736209",
     title: "Discipline for People Who Hate Routines",
     shortDescription:
@@ -237,18 +225,6 @@ export const writing: WritingEntry[] = [
     internalArticle: true,
   },
   {
-    slug: "i-thought-i-had-more-time-in-boise",
-    title: "I Thought I Had More Time in Boise",
-    shortDescription:
-      "a reflection on postponed plans, ordinary evenings, and making room for the people and experiences that matter.",
-    section: "Newsletter coming soon",
-    category: "Reflection",
-    date: "2026-11-30",
-    externalUrl: "#",
-    readingTime: "4 min read",
-    internalArticle: true,
-  },
-  {
     slug: "cna-india-brain-drain",
     title: "India’s Brain Drain Easing? Why More Tech Workers Are Coming Home",
     shortDescription:
@@ -259,6 +235,7 @@ export const writing: WritingEntry[] = [
     externalUrl:
       "https://www.channelnewsasia.com/asia/india-brain-drain-tech-workers-coming-home-6391866",
     readingTime: "6 min read",
+    source: "Channel News Asia",
   },
   {
     slug: "the-ken-study-abroad-gurus",
@@ -271,6 +248,7 @@ export const writing: WritingEntry[] = [
     externalUrl:
       "https://the-ken.com/edsetgo/move-over-finfluencers-the-study-aboard-gurus-are-here/",
     readingTime: "3 min read",
+    source: "The Ken",
   },
   {
     slug: "the-hindu-google-wtm-scholarship",
@@ -283,6 +261,7 @@ export const writing: WritingEntry[] = [
     externalUrl:
       "https://www.thehindu.com/news/national/andhra-pradesh/vignan-student-secures-googles-wtm-scholarship/article32215785.ece/amp/",
     readingTime: "3 min read",
+    source: "The Hindu",
   },
   {
     slug: "ndtv-american-dream-quote",
@@ -295,5 +274,6 @@ export const writing: WritingEntry[] = [
     externalUrl:
       "https://www.ndtv.com/opinion/was-it-the-right-choice-the-american-dream-now-a-nightmare-for-many-5616883/amp/1",
     readingTime: "5 min read",
+    source: "NDTV",
   },
 ];
