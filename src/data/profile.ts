@@ -10,14 +10,8 @@ export const profile = {
   // The main hero paragraph. {{highlight}} markers are rendered with
   // emphasis by the AnimatedText component — see src/components/animated-text.tsx
   heroParagraph: [
-    "I build products. Previously, I built enterprise software for government agencies across the US.",
+    "Currently working at the intersection of products and possibilities. Previously, I built enterprise software for government agencies across the United States.",
   ],
-
-  codexUsage: {
-    prefix: "As per Codex, I've used ",
-    tokens: "1.6B tokens",
-    suffix: " lately · Oct 2, 2026.",
-  },
 
   philosophyQuote:
     "How much of who we become is shaped by what we choose to explore",

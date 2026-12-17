@@ -42,6 +42,20 @@ export const projects: Project[] = [
     githubUrl: undefined,
   },
   {
+    slug: "mulam",
+    title: "Mūlam",
+    shortDescription:
+      "A personal writing companion that helps me notice patterns across what I read, save, and write, then develop clearer ideas in my own voice.",
+    longDescription:
+      "Mūlam is a work-in-progress tool for thinking with my own material. It brings together notes, references, and past writing so I can find recurring ideas, compare how I communicate, and develop drafts through my own edits. It is designed to support the writing process, not replace it.",
+    category: "Personal",
+    status: "Building",
+    image: "/projects/placeholder-immigrantos.svg",
+    tags: ["Personal Voice", "Local First", "Open Source"],
+    accent: "violet",
+    actionLabel: "Currently in progress",
+  },
+  {
     slug: "before-you-buy",
     title: "Before You Buy",
     shortDescription:
@@ -56,20 +70,6 @@ export const projects: Project[] = [
     accent: "violet",
     liveUrl: "https://before-you-buy-ten.vercel.app/",
     githubUrl: undefined,
-  },
-  {
-    slug: "mulam",
-    title: "Mūlam",
-    shortDescription:
-      "A personal writing system that learns how you already write, then helps turn your thoughts, notes, and reading into writing that still sounds like you.",
-    longDescription:
-      "Mūlam combines a personal writing fingerprint, source-aware idea extraction, originality safeguards, and feedback from your edits. The more you use it, the better it understands your voice without flattening it into generic AI language.",
-    category: "Personal",
-    status: "Building",
-    image: "/projects/placeholder-immigrantos.svg",
-    tags: ["Personal Voice", "Local First", "Open Source"],
-    accent: "violet",
-    actionLabel: "In Progress",
   },
   {
     slug: "colink",

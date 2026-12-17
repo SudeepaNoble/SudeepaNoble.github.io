@@ -9,7 +9,6 @@ import { writing, type WritingSection as WritingSectionName } from "@/data/writi
 const sectionOrder: WritingSectionName[] = [
   "Life, Work & Ideas",
   "Products",
-  "Newsletter coming soon",
   "Grad School Applications",
   "Featured Mentions",
 ];
@@ -21,8 +20,6 @@ const sectionDescriptions: Record<WritingSectionName, string> = {
     "Short reflections from X on work, creativity, burnout, and the little systems that shape a life.",
   Products:
     "Notes on product discovery, customer problems, and the decisions behind what gets built.",
-  "Newsletter coming soon":
-    "I’m planning to start a newsletter about living in the moment, and the ordinary moments, choices, and questions that stay with us.",
   "Featured Mentions":
     "Press, interviews, and articles where my work, posts, or story have been referenced.",
 };
