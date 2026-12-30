@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, type FormEvent } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { Container } from "@/components/container";
 import { SectionHeading } from "@/components/section-heading";
@@ -15,49 +15,43 @@ const sectionOrder: AlongTheWaySection[] = [
   "Perspectives",
   "Small Things",
 ];
-const WAITLIST_ENDPOINT =
-  "https://script.google.com/macros/s/AKfycbwTfrHqpQtIkSjiTk4x_FwFQu2zj6IMtXOStSMs8dWKX-uZ36kJr083R4yPqQjmRBuV/exec";
+const BEEHIIV_FORM_ID = "86db69bf-3d74-47ce-8d47-01af10439b8a";
+const NEWSLETTER_URL = "https://sudeepas-newsletter.beehiiv.com/";
+
+function NewsletterSignup() {
+  const formContainer = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const container = formContainer.current;
+    if (!container || container.childNodes.length > 0) return;
+
+    const script = document.createElement("script");
+    script.async = true;
+    script.src = "https://subscribe-forms.beehiiv.com/v3/loader.js";
+    script.dataset.beehiivForm = BEEHIIV_FORM_ID;
+    container.appendChild(script);
+  }, []);
+
+  return (
+    <div className="max-w-xl">
+      <div ref={formContainer} className="max-w-[280px]" aria-label="Newsletter signup" />
+      <p className="mt-3 text-xs leading-relaxed text-ink-soft dark:text-bone-soft">
+        Subscribe to While We’re Here with Sudeepa. Unsubscribe anytime.
+        {" "}
+        <a
+          href={NEWSLETTER_URL}
+          className="underline underline-offset-4 hover:text-accent dark:hover:text-accent-dark"
+        >
+          Open the newsletter ↗
+        </a>
+      </p>
+    </div>
+  );
+}
 
 export function AlongTheWaySection() {
   const [activeSection, setActiveSection] = useState<AlongTheWaySection>("Newsletter");
-  const [email, setEmail] = useState("");
-  const [saved, setSaved] = useState(false);
-  const [submitting, setSubmitting] = useState(false);
-  const [error, setError] = useState(false);
   const content = alongTheWaySections[activeSection];
-
-  async function saveEmail(event: FormEvent<HTMLFormElement>) {
-    event.preventDefault();
-    const normalizedEmail = email.trim().toLowerCase();
-
-    if (!normalizedEmail || !normalizedEmail.includes("@")) {
-      return;
-    }
-
-    setSubmitting(true);
-    setSaved(false);
-    setError(false);
-
-    try {
-      await fetch(WAITLIST_ENDPOINT, {
-        method: "POST",
-        mode: "no-cors",
-        headers: {
-          "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8",
-        },
-        body: new URLSearchParams({
-          email: normalizedEmail,
-          source: "along-the-way",
-        }).toString(),
-      });
-      setEmail("");
-      setSaved(true);
-    } catch {
-      setError(true);
-    } finally {
-      setSubmitting(false);
-    }
-  }
 
   return (
     <section className="py-20 sm:py-28">
@@ -92,48 +86,20 @@ export function AlongTheWaySection() {
             <div className="flex flex-col gap-2">
               <h2 className="font-display text-2xl font-medium text-ink dark:text-bone sm:text-3xl">
                 <span>{activeSection}</span>
-                <span className="ml-3 align-middle font-mono text-xs font-medium text-accent dark:text-accent-dark sm:text-sm">
-                  Coming Soon
-                </span>
+                {activeSection !== "Newsletter" ? (
+                  <span className="ml-3 align-middle font-mono text-xs font-medium text-accent dark:text-accent-dark sm:text-sm">
+                    Coming Soon
+                  </span>
+                ) : null}
               </h2>
               <p className="max-w-3xl text-sm leading-relaxed text-ink-soft dark:text-bone-soft">
                 {content.description}
               </p>
             </div>
 
-            {activeSection === "Newsletter" ? (
-              saved ? (
-                <p className="max-w-3xl text-sm leading-relaxed text-accent dark:text-accent-dark">
-                  Joined. Thank you so much. You’ll be one of the first to know when the first issue is out.
-                </p>
-              ) : (
-                <form onSubmit={saveEmail} className="max-w-xl">
-                  <label className="flex flex-col gap-2 font-mono text-xs text-ink-soft dark:text-bone-soft">
-                    Email address
-                    <input
-                      type="email"
-                      value={email}
-                      onChange={(event) => {
-                        setEmail(event.target.value);
-                        setError(false);
-                      }}
-                      required
-                      disabled={submitting}
-                      aria-label="Email address"
-                      className="min-h-11 border-b border-line bg-transparent px-0 text-sm text-ink outline-none transition-colors focus:border-accent disabled:opacity-60 dark:border-line-dark dark:text-bone dark:focus:border-accent-dark"
-                    />
-                  </label>
-                  <button type="submit" disabled={submitting} className="sr-only">
-                    Submit email address
-                  </button>
-                  {error ? (
-                    <p className="mt-3 text-sm leading-relaxed text-accent dark:text-accent-dark">
-                      Something went wrong. Please try again.
-                    </p>
-                  ) : null}
-                </form>
-              )
-            ) : null}
+            <div hidden={activeSection !== "Newsletter"}>
+              <NewsletterSignup />
+            </div>
 
             <div className="flex flex-col">
               {content.items.map((item) => {
