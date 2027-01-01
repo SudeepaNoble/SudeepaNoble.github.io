@@ -17,7 +17,6 @@ const sectionOrder: AlongTheWaySection[] = [
 ];
 
 const BEEHIIV_FORM_ID = "86db69bf-3d74-47ce-8d47-01af10439b8a";
-const NEWSLETTER_URL = "https://sudeepas-newsletter.beehiiv.com/";
 
 function NewsletterSignup() {
   const formContainer = useRef<HTMLDivElement>(null);
@@ -37,13 +36,7 @@ function NewsletterSignup() {
     <div>
       <div ref={formContainer} className="w-full max-w-[480px]" aria-label="Newsletter signup" />
       <p className="mt-3 text-xs leading-relaxed text-ink-soft dark:text-bone-soft">
-        Subscribe to While We’re Here with Sudeepa. Unsubscribe anytime. {" "}
-        <a
-          href={NEWSLETTER_URL}
-          className="underline underline-offset-4 hover:text-accent dark:hover:text-accent-dark"
-        >
-          Open the newsletter ↗
-        </a>
+        Subscribe to While We’re Here with Sudeepa. Unsubscribe anytime.
       </p>
     </div>
   );
