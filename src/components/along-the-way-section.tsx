@@ -36,7 +36,7 @@ function NewsletterSignup() {
     <div>
       <div ref={formContainer} className="w-full max-w-[480px]" aria-label="Newsletter signup" />
       <p className="mt-3 text-xs leading-relaxed text-ink-soft dark:text-bone-soft">
-        Subscribe to While We’re Here with Sudeepa. Unsubscribe anytime.
+        Subscribe to While We’re Here with Sudeepa.
       </p>
     </div>
   );
