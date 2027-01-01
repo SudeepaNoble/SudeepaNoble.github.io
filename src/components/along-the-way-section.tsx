@@ -33,11 +33,10 @@ function NewsletterSignup() {
   }, []);
 
   return (
-    <div className="max-w-xl">
-      <div ref={formContainer} className="max-w-[280px]" aria-label="Newsletter signup" />
+    <div>
+      <div ref={formContainer} className="w-full max-w-[480px]" aria-label="Newsletter signup" />
       <p className="mt-3 text-xs leading-relaxed text-ink-soft dark:text-bone-soft">
-        Subscribe to While We’re Here with Sudeepa. Unsubscribe anytime.
-        {" "}
+        Subscribe to While We’re Here with Sudeepa. Unsubscribe anytime. {" "}
         <a
           href={NEWSLETTER_URL}
           className="underline underline-offset-4 hover:text-accent dark:hover:text-accent-dark"
