@@ -9,7 +9,7 @@ const navItems = [
   { label: "About", href: "/" },
   { label: "Projects", href: "/projects" },
   { label: "Thoughts", href: "/writing" },
-  { label: "Along the Way", href: "/along-the-way" },
+  { label: "While We’re Here", href: "/along-the-way" },
 ];
 
 export function SiteHeader() {
