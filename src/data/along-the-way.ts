@@ -1,5 +1,5 @@
 export type AlongTheWaySection =
-  | "Newsletter"
+  | "Products"
   | "Recipes"
   | "Perspectives"
   | "Small Things";
@@ -8,18 +8,10 @@ export const alongTheWaySections: Record<
   AlongTheWaySection,
   { description: string; items: Array<{ title: string; description: string; href?: string; action?: string }> }
 > = {
-  Newsletter: {
+  Products: {
     description:
-      "A small newsletter about ordinary moments, useful ideas, good food, and the questions that stay with us.",
-    items: [
-      {
-        title: "I Thought I Had More Time in Boise",
-        description:
-          "A reflection on postponed plans, ordinary evenings, and making room for the people and experiences that matter.",
-        href: "/writing/i-thought-i-had-more-time-in-boise",
-        action: "Read →",
-      },
-    ],
+      "What I'm learning from building products and noticing how other people build theirs.",
+    items: [],
   },
   Recipes: {
     description:

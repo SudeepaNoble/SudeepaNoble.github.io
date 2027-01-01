@@ -10,11 +10,12 @@ import {
 } from "@/data/along-the-way";
 
 const sectionOrder: AlongTheWaySection[] = [
-  "Newsletter",
-  "Recipes",
+  "Products",
   "Perspectives",
+  "Recipes",
   "Small Things",
 ];
+
 const BEEHIIV_FORM_ID = "86db69bf-3d74-47ce-8d47-01af10439b8a";
 const NEWSLETTER_URL = "https://sudeepas-newsletter.beehiiv.com/";
 
@@ -49,7 +50,7 @@ function NewsletterSignup() {
 }
 
 export function AlongTheWaySection() {
-  const [activeSection, setActiveSection] = useState<AlongTheWaySection>("Newsletter");
+  const [activeSection, setActiveSection] = useState<AlongTheWaySection>(sectionOrder[0]);
   const content = alongTheWaySections[activeSection];
 
   return (
@@ -58,8 +59,10 @@ export function AlongTheWaySection() {
         <SectionHeading
           eyebrow="Along the Way"
           title="A little more of what I’m paying attention to."
-          description="Recipes, perspectives, and ordinary things worth sharing beyond the work itself."
+          description="Product lessons, ideas from books, easy recipes, and a few things that made me see the day differently."
         />
+
+        <NewsletterSignup />
 
         <div className="flex flex-col gap-8">
           <div
@@ -85,7 +88,7 @@ export function AlongTheWaySection() {
             <div className="flex flex-col gap-2">
               <h2 className="font-display text-2xl font-medium text-ink dark:text-bone sm:text-3xl">
                 <span>{activeSection}</span>
-                {activeSection !== "Newsletter" ? (
+                {content.items.length === 0 ? (
                   <span className="ml-3 align-middle font-mono text-xs font-medium text-accent dark:text-accent-dark sm:text-sm">
                     Coming Soon
                   </span>
@@ -96,11 +99,7 @@ export function AlongTheWaySection() {
               </p>
             </div>
 
-            <div hidden={activeSection !== "Newsletter"}>
-              <NewsletterSignup />
-            </div>
-
-            <div className="flex flex-col">
+            <div className={content.items.length ? "flex flex-col" : "hidden"}>
               {content.items.map((item) => {
                 const className = "group flex flex-col gap-4 border-b border-line py-7 transition-colors hover:border-accent/50 dark:border-line-dark dark:hover:border-accent-dark/50 sm:flex-row sm:items-center sm:justify-between sm:gap-8";
                 const body = (
